@@ -1,12 +1,12 @@
 {
-    "name": "dental_app",
-    "short_name": "dental_app",
+    "name": "Dental App",
+    "short_name": "Dental App",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#0E7C86",
+    "theme_color": "#0E7C86",
+    "description": "Приложение для стоматологической клиники: расписание, карточки пациентов, зубная формула, планы лечения.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
